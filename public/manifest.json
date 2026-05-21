@@ -1,0 +1,7 @@
+{
+  "name": "Penpot Vectorize",
+  "code": "plugin.js",
+  "icon": "icon.png",
+  "description": "Trace bitmap images into editable SVG paths without leaving the canvas.",
+  "permissions": ["content:read", "content:write"]
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Penpot Vectorize</title>
+  </head>
+  <body data-theme="light">
+    <div class="app">
+      <main class="app__body">
+        <section class="app__section" aria-label="Selected image">
+          <div id="source-panel"></div>
+        </section>
+
+        <section class="app__section" aria-label="Preset">
+          <h2 class="app__section-title">Style preset</h2>
+          <div id="preset-chips"></div>
+        </section>
+
+        <section class="app__section" aria-label="Advanced">
+          <div id="advanced-panel"></div>
+        </section>
+
+        <section class="app__section app__section--grow" aria-label="Preview">
+          <h2 class="app__section-title">Preview</h2>
+          <div id="preview-panel"></div>
+        </section>
+      </main>
+
+      <footer class="app__footer">
+        <div id="action-bar"></div>
+        <p class="app__status" data-status hidden></p>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
