@@ -4,7 +4,8 @@ A Penpot plugin that turns the selected bitmap image (a PNG/JPG inside an
 Image shape, or any shape with an image fill) into editable SVG paths and
 inserts them back into the canvas.
 
-<!-- Add a cover screenshot here once available -->
+<img width="1497" height="888" alt="cover-vectorize" src="https://github.com/user-attachments/assets/27a0b237-afcc-4c36-a7e4-4a14bce6fc2a" />
+
 
 ## Requirements
 
