@@ -1,0 +1,1 @@
+# penpot-vectorize-plugin
